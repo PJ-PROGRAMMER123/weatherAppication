@@ -1,0 +1,30 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+  <h2>🌤 Weather Dashboard</h2>
+  <input type="text" id="city" placeholder="Enter city name" />
+  <button onclick="fetchWeather()">Get Weather</button>
+
+  <div id="current" class="card" style="display:none;">
+    <h3 id="city-name"></h3>
+    <img id="icon" src="" alt="Weather icon" />
+    <p><strong>Temp:</strong> <span id="temp"></span>°C</p>
+    <p><strong>Humidity:</strong> <span id="humidity"></span>%</p>
+    <p><strong>Condition:</strong> <span id="description"></span></p>
+  </div>
+
+  <div id="forecast" class="forecast" style="display:none;"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
